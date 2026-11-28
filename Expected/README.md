@@ -13,8 +13,8 @@ Reference results for the SBOLTestSuite files, for implementations to compare ag
 
 ## `validation/issues.json`
 
-For each SBOL2 file (SBOL2, SBOL2_bp, SBOL2_ic, SBOL2_nc, InvalidFiles) and each SBOL3 file (SBOL3,
-SBOL3_InvalidFiles): every distinct issue as `[rule, severity, subject, [configurations]]`, where the
+For each SBOL2 file (SBOL2, SBOL2_bp, SBOL2_ic, SBOL2_nc, InvalidFiles, SBOL2_InvalidFiles) and each SBOL3 file
+(SBOL3, SBOL3_InvalidFiles): every distinct issue as `[rule, severity, subject, [configurations]]`, where the
 configurations are those under which the issue is reported. `configs` defines each configuration as the rule
 families it switches relative to the defaults: completeness and compliant-URI rules on for both versions,
 best-practice (SHOULD) rules on for SBOL3 and off for SBOL2. A subject that is a blank node is written `_:`. A file

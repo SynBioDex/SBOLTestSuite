@@ -5,7 +5,8 @@ The SBOLTestSuite contains the latest set of examples created using the Syntheti
 The repository is organized into the following directories : 
 
 ```
-1. InvalidFiles : SBOL2 files that each violate one SBOL2 validation rule; sbol-NNNNN*.xml violates sbol2-NNNNN.
+1. InvalidFiles : SBOL2 files that each violate one SBOL2 validation rule; sbol-NNNNN.xml violates sbol2-NNNNN
+   and is rejected by libSBOLj with that rule.
 2. GenBank : A series of GenBank files
 3. RDF :  A series of SBOL files encoded using RDF format. 
 4. SBOL1 : SBOL files which encode the SBOL1 data model. 
@@ -15,12 +16,14 @@ The repository is organized into the following directories :
 8. SBOL2_nc : SBOL files that are not compliant.
 9. SBOL3 : Valid SBOL3 files, each test case in several serializations; validation_examples/ holds small valid
    documents that exercise individual validation rules.
-10. SBOL3_InvalidFiles : SBOL3 Turtle files that each violate one SBOL3 validation rule;
+10. SBOL2_InvalidFiles : Further SBOL2 files that each violate one SBOL2 validation rule;
+    sbol2-NNNNN_<case>.xml violates sbol2-NNNNN.
+11. SBOL3_InvalidFiles : SBOL3 Turtle files that each violate one SBOL3 validation rule;
     sbol3-NNNNN_<case>.ttl violates sbol3-NNNNN.
-11. Expected : Reference outputs for the files above: the validation issues each file produces, and the result of
+12. Expected : Reference outputs for the files above: the validation issues each file produces, and the result of
     converting each file between SBOL2 and SBOL3. See Expected/README.md.
-12. Rules : The SBOL2 and SBOL3 validation-rule catalogs as JSON.
-13. Ontology : The ontology facts (term hierarchy and SBOL classification) that ontology-dependent rules use.
+13. Rules : The SBOL2 and SBOL3 validation-rule catalogs as JSON.
+14. Ontology : The ontology facts (term hierarchy and SBOL classification) that ontology-dependent rules use.
 ```
 
 # Submitting a SBOL Test File

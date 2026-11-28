@@ -1,8 +1,8 @@
 """Generate the SBOLTestSuite reference data under Expected/, Rules/, and Ontology/.
 
 Expected/validation/issues.json
-    For every SBOL 2 file (SBOL2, SBOL2_bp, SBOL2_ic, SBOL2_nc, InvalidFiles) and every SBOL 3 file (SBOL3,
-    SBOL3_InvalidFiles), the validation issues a conforming validator reports under each configuration in
+    For every SBOL 2 file (SBOL2, SBOL2_bp, SBOL2_ic, SBOL2_nc, InvalidFiles, SBOL2_InvalidFiles) and every SBOL 3
+    file (SBOL3, SBOL3_InvalidFiles), the validation issues a conforming validator reports under each configuration in
     CONFIGS, as [rule, severity, subject, [configurations]]. Blank-node subjects are written as "_:".
 
 Expected/conversion/
@@ -42,7 +42,7 @@ from typing import Dict, List, Optional, Tuple
 
 ROOT = Path(__file__).resolve().parent.parent
 EXPECTED = ROOT / "Expected"
-SBOL2_DIRS = ("SBOL2", "SBOL2_bp", "SBOL2_ic", "SBOL2_nc", "InvalidFiles")
+SBOL2_DIRS = ("SBOL2", "SBOL2_bp", "SBOL2_ic", "SBOL2_nc", "InvalidFiles", "SBOL2_InvalidFiles")
 SBOL3_DIRS = ("SBOL3", "SBOL3_InvalidFiles")
 CONVERSION_SBOL2_DIRS = ("SBOL2", "SBOL2_bp", "SBOL2_ic", "SBOL2_nc")
 CONVERSION_SBOL3_DIRS = ("SBOL3",)
