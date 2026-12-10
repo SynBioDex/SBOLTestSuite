@@ -78,26 +78,20 @@
 <https://synbiohub.org/public/igem/1/BBa_E0422> <http://sbols.org/v3#hasFeature> <https://synbiohub.org/public/igem/1/BBa_E0422/component942815> .
 <https://synbiohub.org/public/igem/1/BBa_E0422/component942815> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> .
-<https://synbiohub.org/public/igem/1/BBa_E0422/component942815/gl942815> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <https://synbiohub.org/public/igem/BBa_E0422/annotation942815/gl942815/1> ;
-	<http://sbols.org/v3#displayId> "gl942815" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<https://synbiohub.org/public/igem/1/BBa_E0422/component942815> <http://sbols.org/v3#hasLocation> <https://synbiohub.org/public/igem/1/BBa_E0422/component942815/gl942815> .
 <http://michael.zhang/1/Pro_GeneratedInstance82> <http://sbols.org/v3#hasNamespace> <http://michael.zhang> .
 <https://synbiohub.org/public/igem/1/BBa_E0422> <http://sbols.org/v3#hasNamespace> <https://synbiohub.org/public/igem> .
-<https://synbiohub.org/public/igem/1/BBa_E0422/component942815/gl942815> <http://sbols.org/v3#hasSequence> <https://synbiohub.org/public/igem/1/BBa_E0422_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <https://synbiohub.org/public/igem/1/BBa_E0422_seq> a <http://sbols.org/v3#Sequence> ;
 	<http://sbols.org/v3#displayId> "BBa_E0422_seq" ;
 	<http://sbols.org/v3#encoding> <https://identifiers.org/edam:format_1207> ;
 	<http://sbols.org/v3#hasNamespace> <https://synbiohub.org/public/igem> .
 <https://synbiohub.org/public/igem/1/BBa_E0422> <http://sbols.org/v3#hasSequence> <https://synbiohub.org/public/igem/1/BBa_E0422_seq> ;
 	<https://sbols.org/backport/2_3#sbol3TempSequenceURI> <https://synbiohub.org/public/igem/1/BBa_E0422_seq> .
+<https://synbiohub.org/public/igem/1/BBa_E0422/component942815> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<https://synbiohub.org/public/igem/BBa_E0422/1> <http://sbols.org/v2#sequenceAnnotation> <https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> <http://purl.org/dc/terms/title> \"BBa_E0022\" .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> <http://sbols.org/v2#component> <https://synbiohub.org/public/igem/BBa_E0422/component942815/1> .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> <http://sbols.org/v2#displayId> \"annotation942815\" .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> <http://sbols.org/v2#location> <https://synbiohub.org/public/igem/BBa_E0422/annotation942815/gl942815/1> .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> <http://sbols.org/v2#persistentIdentity> <https://synbiohub.org/public/igem/BBa_E0422/annotation942815> .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> <http://sbols.org/v2#version> \"1\" .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> <http://wiki.synbiohub.org/wiki/Terms/synbiohub#topLevel> <https://synbiohub.org/public/igem/BBa_E0422/1> .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/gl942815/1> <http://sbols.org/v2#displayId> \"gl942815\" .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/gl942815/1> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/gl942815/1> <http://sbols.org/v2#persistentIdentity> <https://synbiohub.org/public/igem/BBa_E0422/annotation942815/gl942815> .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/gl942815/1> <http://sbols.org/v2#version> \"1\" .\n<https://synbiohub.org/public/igem/BBa_E0422/annotation942815/gl942815/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> ." .
 <http://michael.zhang/1/Pro_GeneratedInstance82/Interface1> a <http://sbols.org/v3#Interface> ;
 	<http://sbols.org/v3#displayId> "Interface1" ;
 	<http://sbols.org/v3#nondirectional> <http://michael.zhang/1/Pro_GeneratedInstance82/Op_Component> , <http://michael.zhang/1/Pro_GeneratedInstance82/Pro1_Component> .
 <http://michael.zhang/1/Pro_GeneratedInstance82> <http://sbols.org/v3#hasInterface> <http://michael.zhang/1/Pro_GeneratedInstance82/Interface1> .
 <https://synbiohub.org/public/igem/1/BBa_E0422/Interface1> a <http://sbols.org/v3#Interface> ;
 	<http://sbols.org/v3#displayId> "Interface1" ;
-	<http://sbols.org/v3#nondirectional> <https://synbiohub.org/public/igem/1/BBa_E0422/component942803> , <https://synbiohub.org/public/igem/1/BBa_E0422/component942823> , <https://synbiohub.org/public/igem/1/BBa_E0422/component942833> , <https://synbiohub.org/public/igem/1/BBa_E0422/component942815> .
+	<http://sbols.org/v3#nondirectional> <https://synbiohub.org/public/igem/1/BBa_E0422/component942833> , <https://synbiohub.org/public/igem/1/BBa_E0422/component942823> , <https://synbiohub.org/public/igem/1/BBa_E0422/component942803> , <https://synbiohub.org/public/igem/1/BBa_E0422/component942815> .
 <https://synbiohub.org/public/igem/1/BBa_E0422> <http://sbols.org/v3#hasInterface> <https://synbiohub.org/public/igem/1/BBa_E0422/Interface1> .

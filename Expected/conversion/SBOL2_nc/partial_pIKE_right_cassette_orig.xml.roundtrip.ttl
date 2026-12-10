@@ -29,23 +29,11 @@
 	<http://sbols.org/v3#displayId> "component0" ;
 	<http://sbols.org/v3#instanceOf> <http://partsregistry.org/part/BBa_R0010> .
 <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8> <http://sbols.org/v3#hasFeature> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component0> .
-<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3_genericLocation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
 <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component0/range> a <http://sbols.org/v3#Range> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component0_range/range> ;
 	<http://sbols.org/v3#displayId> "range" ;
 	<http://sbols.org/v3#start> "1" ;
 	<http://sbols.org/v3#end> "200" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1_genericLocation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2_genericLocation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
 	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
 <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/sequenceConstraint1> a <http://sbols.org/v3#Constraint> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/sequenceConstraint1> ;
@@ -80,14 +68,6 @@
 	<http://sbols.org/v3#displayId> "component1" ;
 	<http://sbols.org/v3#instanceOf> <http://partsregistry.org/part/BBa_C0040> .
 <urn:c951c2cc-8caa-46eb-9439-4680574ee169> <http://sbols.org/v3#hasFeature> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1> .
-<urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0_genericLocation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1_genericLocation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
 <urn:c951c2cc-8caa-46eb-9439-4680574ee169/sequenceConstraint1> a <http://sbols.org/v3#Constraint> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/sequenceConstraint1> ;
 	<http://sbols.org/v3#restriction> <http://sbols.org/v3#precedes> ;
@@ -143,14 +123,6 @@
 	<http://sbols.org/v3#displayId> "component1" ;
 	<http://sbols.org/v3#instanceOf> <http://partsregistry.org/part/BBa_E0040> .
 <urn:3b787f85-3d90-4519-a124-d0041b7da66b> <http://sbols.org/v3#hasFeature> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1> .
-<urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1_genericLocation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0_genericLocation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
 <urn:3b787f85-3d90-4519-a124-d0041b7da66b/sequenceConstraint1> a <http://sbols.org/v3#Constraint> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/sequenceConstraint1> ;
 	<http://sbols.org/v3#restriction> <http://sbols.org/v3#precedes> ;
@@ -169,30 +141,23 @@
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/seq/partseq_5309> ;
 	<http://sbols.org/v3#elements> "atgcgtaaaggagaagaacttttcactggagttgtcccaattcttgttgaattagatggtgatgttaatgggcacaaattttctgtcagtggagagggtgaaggtgatgcaacatacggaaaacttacccttaaatttatttgcactactggaaaactacctgttccatggccaacacttgtcactactttcggttatggtgttcaatgctttgcgagatacccagatcatatgaaacagcatgactttttcaagagtgccatgcccgaaggttatgtacaggaaagaactatatttttcaaagatgacgggaactacaagacacgtgctgaagtcaagtttgaaggtgatacccttgttaatagaatcgagttaaaaggtattgattttaaagaagatggaaacattcttggacacaaattggaatacaactataactcacacaatgtatacatcatggcagacaaacaaaagaatggaatcaaagttaacttcaaaattagacacaacattgaagatggaagcgttcaactagcagaccattatcaacaaaatactccaattggcgatggccctgtccttttaccagacaaccattacctgtccacacaatctgccctttcgaaagatcccaacgaaaagagagaccacatggtccttcttgagtttgtaacagctgctgggattacacatggcatggatgaactatacaaataataa" ;
 	<http://sbols.org/v3#encoding> <https://identifiers.org/edam:format_1207> .
-<urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0_genericLocation> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0_genericLocation> ;
-	<http://sbols.org/v3#hasLocation> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0/genericLocation> .
-<urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1_genericLocation> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1_genericLocation> ;
-	<http://sbols.org/v3#hasLocation> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1/genericLocation> .
-<urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0_genericLocation> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0_genericLocation> ;
-	<http://sbols.org/v3#hasLocation> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0/genericLocation> .
-<urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1_genericLocation> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1_genericLocation> ;
-	<http://sbols.org/v3#hasLocation> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1/genericLocation> .
 <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component0> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component0_range> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component0_range> ;
 	<http://sbols.org/v3#hasLocation> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component0/range> .
-<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1_genericLocation> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1_genericLocation> ;
-	<http://sbols.org/v3#hasLocation> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1/genericLocation> .
-<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2_genericLocation> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2_genericLocation> ;
-	<http://sbols.org/v3#hasLocation> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2/genericLocation> .
-<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3_genericLocation> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3_genericLocation> ;
-	<http://sbols.org/v3#hasLocation> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3/genericLocation> .
+<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:139fd881-e36b-4b19-acbe-6ed372f18676> ;
+	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:139fd881-e36b-4b19-acbe-6ed372f18676> .
+<urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:3aec1249-b602-47e1-b919-8826ee71d6be> ;
+	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:3aec1249-b602-47e1-b919-8826ee71d6be> .
+<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:5596babc-99de-478a-964d-425f14926186> ;
+	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:5596babc-99de-478a-964d-425f14926186> .
+<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> ;
+	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> .
+<urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:d1e2df30-12bf-499a-85d2-95736ec9a183> ;
+	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:d1e2df30-12bf-499a-85d2-95736ec9a183> .
+<urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:f6071601-1d80-4bd1-9142-21cd931cc545> ;
+	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:f6071601-1d80-4bd1-9142-21cd931cc545> .
+<urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <urn:f864600d-52c9-459f-bc49-4b4133695b01> ;
+	<https://sbols.org/backport/2_3#sbol2OriginalURI> <urn:f864600d-52c9-459f-bc49-4b4133695b01> .
 <http://partsregistry.org/part/BBa_C0040> <http://sbols.org/v3#hasNamespace> <http://partsregistry.org/part> .
 <http://partsregistry.org/part/BBa_E0040> <http://sbols.org/v3#hasNamespace> <http://partsregistry.org/part> .
 <http://partsregistry.org/part/BBa_R0010> <http://sbols.org/v3#hasNamespace> <http://partsregistry.org/part> .
@@ -205,21 +170,7 @@
 <urn:c951c2cc-8caa-46eb-9439-4680574ee169> <http://sbols.org/v3#hasNamespace> <urn:c951c2cc-8caa-46eb-9439-4680574ee169> .
 <urn:d544b3f6-0a37-45ac-83a9-5b7a6b0b19bd> <http://sbols.org/v3#hasNamespace> <urn:d544b3f6-0a37-45ac-83a9-5b7a6b0b19bd> .
 <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8> <http://sbols.org/v3#hasNamespace> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8> .
-<urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1/genericLocation> <http://sbols.org/v3#hasSequence> <urn:c951c2cc-8caa-46eb-9439-4680574ee169_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1/genericLocation> <http://sbols.org/v3#hasSequence> <urn:3b787f85-3d90-4519-a124-d0041b7da66b_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3/genericLocation> <http://sbols.org/v3#hasSequence> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0/genericLocation> <http://sbols.org/v3#hasSequence> <urn:3b787f85-3d90-4519-a124-d0041b7da66b_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component0/range> <http://sbols.org/v3#hasSequence> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0/genericLocation> <http://sbols.org/v3#hasSequence> <urn:c951c2cc-8caa-46eb-9439-4680574ee169_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2/genericLocation> <http://sbols.org/v3#hasSequence> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1/genericLocation> <http://sbols.org/v3#hasSequence> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8_seq> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8_seq> a <http://sbols.org/v3#Sequence> ;
 	<http://sbols.org/v3#displayId> "da0805ac-06ea-4de8-98dc-fc731d9c37a8_seq" ;
@@ -236,15 +187,22 @@
 	<http://sbols.org/v3#encoding> <https://identifiers.org/edam:format_1207> .
 <urn:3b787f85-3d90-4519-a124-d0041b7da66b> <http://sbols.org/v3#hasSequence> <urn:3b787f85-3d90-4519-a124-d0041b7da66b_seq> ;
 	<https://sbols.org/backport/2_3#sbol3TempSequenceURI> <urn:3b787f85-3d90-4519-a124-d0041b7da66b_seq> .
-<urn:c951c2cc-8caa-46eb-9439-4680574ee169/Interface1> a <http://sbols.org/v3#Interface> ;
-	<http://sbols.org/v3#displayId> "Interface1" ;
-	<http://sbols.org/v3#nondirectional> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1> , <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0> .
-<urn:c951c2cc-8caa-46eb-9439-4680574ee169> <http://sbols.org/v3#hasInterface> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/Interface1> .
+<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<urn:139fd881-e36b-4b19-acbe-6ed372f18676/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<urn:139fd881-e36b-4b19-acbe-6ed372f18676/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<urn:139fd881-e36b-4b19-acbe-6ed372f18676/genericLocation> <http://sbols.org/v2#persistentIdentity> <urn:139fd881-e36b-4b19-acbe-6ed372f18676/genericLocation> .\n<urn:139fd881-e36b-4b19-acbe-6ed372f18676/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<urn:139fd881-e36b-4b19-acbe-6ed372f18676> <http://sbols.org/v2#component> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1> .\n<urn:139fd881-e36b-4b19-acbe-6ed372f18676> <http://sbols.org/v2#displayId> \"annotation2\" .\n<urn:139fd881-e36b-4b19-acbe-6ed372f18676> <http://sbols.org/v2#location> <urn:139fd881-e36b-4b19-acbe-6ed372f18676/genericLocation> .\n<urn:139fd881-e36b-4b19-acbe-6ed372f18676> <http://sbols.org/v2#persistentIdentity> <urn:139fd881-e36b-4b19-acbe-6ed372f18676> .\n<urn:139fd881-e36b-4b19-acbe-6ed372f18676> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8> <http://sbols.org/v2#sequenceAnnotation> <urn:139fd881-e36b-4b19-acbe-6ed372f18676> ." .
+<urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<urn:3aec1249-b602-47e1-b919-8826ee71d6be/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<urn:3aec1249-b602-47e1-b919-8826ee71d6be/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<urn:3aec1249-b602-47e1-b919-8826ee71d6be/genericLocation> <http://sbols.org/v2#persistentIdentity> <urn:3aec1249-b602-47e1-b919-8826ee71d6be/genericLocation> .\n<urn:3aec1249-b602-47e1-b919-8826ee71d6be/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<urn:3aec1249-b602-47e1-b919-8826ee71d6be> <http://sbols.org/v2#component> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1> .\n<urn:3aec1249-b602-47e1-b919-8826ee71d6be> <http://sbols.org/v2#displayId> \"annotation2\" .\n<urn:3aec1249-b602-47e1-b919-8826ee71d6be> <http://sbols.org/v2#location> <urn:3aec1249-b602-47e1-b919-8826ee71d6be/genericLocation> .\n<urn:3aec1249-b602-47e1-b919-8826ee71d6be> <http://sbols.org/v2#persistentIdentity> <urn:3aec1249-b602-47e1-b919-8826ee71d6be> .\n<urn:3aec1249-b602-47e1-b919-8826ee71d6be> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<urn:3b787f85-3d90-4519-a124-d0041b7da66b> <http://sbols.org/v2#sequenceAnnotation> <urn:3aec1249-b602-47e1-b919-8826ee71d6be> ." .
+<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<urn:5596babc-99de-478a-964d-425f14926186/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<urn:5596babc-99de-478a-964d-425f14926186/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<urn:5596babc-99de-478a-964d-425f14926186/genericLocation> <http://sbols.org/v2#persistentIdentity> <urn:5596babc-99de-478a-964d-425f14926186/genericLocation> .\n<urn:5596babc-99de-478a-964d-425f14926186/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<urn:5596babc-99de-478a-964d-425f14926186> <http://sbols.org/v2#component> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2> .\n<urn:5596babc-99de-478a-964d-425f14926186> <http://sbols.org/v2#displayId> \"annotation3\" .\n<urn:5596babc-99de-478a-964d-425f14926186> <http://sbols.org/v2#location> <urn:5596babc-99de-478a-964d-425f14926186/genericLocation> .\n<urn:5596babc-99de-478a-964d-425f14926186> <http://sbols.org/v2#persistentIdentity> <urn:5596babc-99de-478a-964d-425f14926186> .\n<urn:5596babc-99de-478a-964d-425f14926186> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8> <http://sbols.org/v2#sequenceAnnotation> <urn:5596babc-99de-478a-964d-425f14926186> ." .
+<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb/genericLocation> <http://sbols.org/v2#persistentIdentity> <urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb/genericLocation> .\n<urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> <http://sbols.org/v2#component> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3> .\n<urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> <http://sbols.org/v2#displayId> \"annotation4\" .\n<urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> <http://sbols.org/v2#location> <urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb/genericLocation> .\n<urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> <http://sbols.org/v2#persistentIdentity> <urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> .\n<urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8> <http://sbols.org/v2#sequenceAnnotation> <urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> ." .
+<urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<urn:c951c2cc-8caa-46eb-9439-4680574ee169> <http://sbols.org/v2#sequenceAnnotation> <urn:d1e2df30-12bf-499a-85d2-95736ec9a183> .\n<urn:d1e2df30-12bf-499a-85d2-95736ec9a183/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<urn:d1e2df30-12bf-499a-85d2-95736ec9a183/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<urn:d1e2df30-12bf-499a-85d2-95736ec9a183/genericLocation> <http://sbols.org/v2#persistentIdentity> <urn:d1e2df30-12bf-499a-85d2-95736ec9a183/genericLocation> .\n<urn:d1e2df30-12bf-499a-85d2-95736ec9a183/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<urn:d1e2df30-12bf-499a-85d2-95736ec9a183> <http://sbols.org/v2#component> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1> .\n<urn:d1e2df30-12bf-499a-85d2-95736ec9a183> <http://sbols.org/v2#displayId> \"annotation2\" .\n<urn:d1e2df30-12bf-499a-85d2-95736ec9a183> <http://sbols.org/v2#location> <urn:d1e2df30-12bf-499a-85d2-95736ec9a183/genericLocation> .\n<urn:d1e2df30-12bf-499a-85d2-95736ec9a183> <http://sbols.org/v2#persistentIdentity> <urn:d1e2df30-12bf-499a-85d2-95736ec9a183> .\n<urn:d1e2df30-12bf-499a-85d2-95736ec9a183> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> ." .
+<urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<urn:3b787f85-3d90-4519-a124-d0041b7da66b> <http://sbols.org/v2#sequenceAnnotation> <urn:f6071601-1d80-4bd1-9142-21cd931cc545> .\n<urn:f6071601-1d80-4bd1-9142-21cd931cc545/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<urn:f6071601-1d80-4bd1-9142-21cd931cc545/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<urn:f6071601-1d80-4bd1-9142-21cd931cc545/genericLocation> <http://sbols.org/v2#persistentIdentity> <urn:f6071601-1d80-4bd1-9142-21cd931cc545/genericLocation> .\n<urn:f6071601-1d80-4bd1-9142-21cd931cc545/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<urn:f6071601-1d80-4bd1-9142-21cd931cc545> <http://sbols.org/v2#component> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0> .\n<urn:f6071601-1d80-4bd1-9142-21cd931cc545> <http://sbols.org/v2#displayId> \"annotation1\" .\n<urn:f6071601-1d80-4bd1-9142-21cd931cc545> <http://sbols.org/v2#location> <urn:f6071601-1d80-4bd1-9142-21cd931cc545/genericLocation> .\n<urn:f6071601-1d80-4bd1-9142-21cd931cc545> <http://sbols.org/v2#persistentIdentity> <urn:f6071601-1d80-4bd1-9142-21cd931cc545> .\n<urn:f6071601-1d80-4bd1-9142-21cd931cc545> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> ." .
+<urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<urn:c951c2cc-8caa-46eb-9439-4680574ee169> <http://sbols.org/v2#sequenceAnnotation> <urn:f864600d-52c9-459f-bc49-4b4133695b01> .\n<urn:f864600d-52c9-459f-bc49-4b4133695b01/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<urn:f864600d-52c9-459f-bc49-4b4133695b01/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<urn:f864600d-52c9-459f-bc49-4b4133695b01/genericLocation> <http://sbols.org/v2#persistentIdentity> <urn:f864600d-52c9-459f-bc49-4b4133695b01/genericLocation> .\n<urn:f864600d-52c9-459f-bc49-4b4133695b01/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<urn:f864600d-52c9-459f-bc49-4b4133695b01> <http://sbols.org/v2#component> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0> .\n<urn:f864600d-52c9-459f-bc49-4b4133695b01> <http://sbols.org/v2#displayId> \"annotation1\" .\n<urn:f864600d-52c9-459f-bc49-4b4133695b01> <http://sbols.org/v2#location> <urn:f864600d-52c9-459f-bc49-4b4133695b01/genericLocation> .\n<urn:f864600d-52c9-459f-bc49-4b4133695b01> <http://sbols.org/v2#persistentIdentity> <urn:f864600d-52c9-459f-bc49-4b4133695b01> .\n<urn:f864600d-52c9-459f-bc49-4b4133695b01> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> ." .
 <urn:3b787f85-3d90-4519-a124-d0041b7da66b/Interface1> a <http://sbols.org/v3#Interface> ;
 	<http://sbols.org/v3#displayId> "Interface1" ;
 	<http://sbols.org/v3#nondirectional> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component0> , <urn:3b787f85-3d90-4519-a124-d0041b7da66b/component1> .
 <urn:3b787f85-3d90-4519-a124-d0041b7da66b> <http://sbols.org/v3#hasInterface> <urn:3b787f85-3d90-4519-a124-d0041b7da66b/Interface1> .
+<urn:c951c2cc-8caa-46eb-9439-4680574ee169/Interface1> a <http://sbols.org/v3#Interface> ;
+	<http://sbols.org/v3#displayId> "Interface1" ;
+	<http://sbols.org/v3#nondirectional> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component1> , <urn:c951c2cc-8caa-46eb-9439-4680574ee169/component0> .
+<urn:c951c2cc-8caa-46eb-9439-4680574ee169> <http://sbols.org/v3#hasInterface> <urn:c951c2cc-8caa-46eb-9439-4680574ee169/Interface1> .
 <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/Interface1> a <http://sbols.org/v3#Interface> ;
 	<http://sbols.org/v3#displayId> "Interface1" ;
-	<http://sbols.org/v3#nondirectional> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1> , <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component0> , <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2> , <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3> .
+	<http://sbols.org/v3#nondirectional> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component0> , <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component2> , <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component1> , <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/component3> .
 <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8> <http://sbols.org/v3#hasInterface> <urn:da0805ac-06ea-4de8-98dc-fc731d9c37a8/Interface1> .

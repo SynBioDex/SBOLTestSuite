@@ -78,11 +78,6 @@
 <http://partsregistry.org/cd/BBa_F2620> <http://sbols.org/v3#hasFeature> <http://partsregistry.org/cd/BBa_F2620/rbs> .
 <http://partsregistry.org/cd/BBa_F2620/rbs> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/cd/BBa_F2620/anno2> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/cd/BBa_F2620/anno2> .
-<http://partsregistry.org/cd/BBa_F2620/rbs/GenericLocation_anno2> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/cd/BBa_F2620/anno2/GenericLocation_anno2> ;
-	<http://sbols.org/v3#displayId> "GenericLocation_anno2" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<http://partsregistry.org/cd/BBa_F2620/rbs> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/cd/BBa_F2620/rbs/GenericLocation_anno2> .
 <http://partsregistry.org/cd/BBa_C0062> a <http://sbols.org/v3#Component> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/cd/BBa_C0062> ;
 	<http://sbols.org/v3#displayId> "BBa_C0062" ;
@@ -97,25 +92,24 @@
 <http://partsregistry.org/cd/BBa_R0040> <http://sbols.org/v3#hasNamespace> <http://partsregistry.org/cd> .
 <http://partsregistry.org/cd/BBa_R0062> <http://sbols.org/v3#hasNamespace> <http://partsregistry.org/cd> .
 <http://www.async.ece.utah.edu/GenericLocationComponent> <http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
-<http://partsregistry.org/cd/BBa_F2620/rbs/GenericLocation_anno2> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/cd/BBa_F2620_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://www.async.ece.utah.edu/GenericLocationComponent/gl_seqAnn/GenericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/GenericLocationComponent_seq> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://www.async.ece.utah.edu/GenericLocationComponent/gl_seqAnn/gl> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/GenericLocationComponent_seq> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/GenericLocationComponent_seq> a <http://sbols.org/v3#Sequence> ;
-	<http://sbols.org/v3#displayId> "GenericLocationComponent_seq" ;
-	<http://sbols.org/v3#encoding> <https://identifiers.org/edam:format_1207> ;
-	<http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
-<http://www.async.ece.utah.edu/GenericLocationComponent> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/GenericLocationComponent_seq> ;
-	<https://sbols.org/backport/2_3#sbol3TempSequenceURI> <http://www.async.ece.utah.edu/GenericLocationComponent_seq> .
 <http://partsregistry.org/cd/BBa_F2620_seq> a <http://sbols.org/v3#Sequence> ;
 	<http://sbols.org/v3#displayId> "BBa_F2620_seq" ;
 	<http://sbols.org/v3#encoding> <https://identifiers.org/edam:format_1207> ;
 	<http://sbols.org/v3#hasNamespace> <http://partsregistry.org/cd> .
 <http://partsregistry.org/cd/BBa_F2620> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/cd/BBa_F2620_seq> ;
 	<https://sbols.org/backport/2_3#sbol3TempSequenceURI> <http://partsregistry.org/cd/BBa_F2620_seq> .
+<http://www.async.ece.utah.edu/GenericLocationComponent_seq> a <http://sbols.org/v3#Sequence> ;
+	<http://sbols.org/v3#displayId> "GenericLocationComponent_seq" ;
+	<http://sbols.org/v3#encoding> <https://identifiers.org/edam:format_1207> ;
+	<http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
+<http://www.async.ece.utah.edu/GenericLocationComponent> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/GenericLocationComponent_seq> ;
+	<https://sbols.org/backport/2_3#sbol3TempSequenceURI> <http://www.async.ece.utah.edu/GenericLocationComponent_seq> .
+<http://partsregistry.org/cd/BBa_F2620/rbs> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/cd/BBa_F2620/anno2/GenericLocation_anno2> <http://sbols.org/v2#displayId> \"GenericLocation_anno2\" .\n<http://partsregistry.org/cd/BBa_F2620/anno2/GenericLocation_anno2> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<http://partsregistry.org/cd/BBa_F2620/anno2/GenericLocation_anno2> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/cd/BBa_F2620/anno2/GenericLocation_anno2> .\n<http://partsregistry.org/cd/BBa_F2620/anno2/GenericLocation_anno2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/cd/BBa_F2620/anno2> <http://sbols.org/v2#component> <http://partsregistry.org/cd/BBa_F2620/rbs> .\n<http://partsregistry.org/cd/BBa_F2620/anno2> <http://sbols.org/v2#displayId> \"anno2\" .\n<http://partsregistry.org/cd/BBa_F2620/anno2> <http://sbols.org/v2#location> <http://partsregistry.org/cd/BBa_F2620/anno2/GenericLocation_anno2> .\n<http://partsregistry.org/cd/BBa_F2620/anno2> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/cd/BBa_F2620/anno2> .\n<http://partsregistry.org/cd/BBa_F2620/anno2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/cd/BBa_F2620> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/cd/BBa_F2620/anno2> ." .
 <http://partsregistry.org/cd/BBa_F2620/Interface1> a <http://sbols.org/v3#Interface> ;
 	<http://sbols.org/v3#displayId> "Interface1" ;
-	<http://sbols.org/v3#nondirectional> <http://partsregistry.org/cd/BBa_F2620/pTetR> , <http://partsregistry.org/cd/BBa_F2620/rbs> , <http://partsregistry.org/cd/BBa_F2620/pLuxR> , <http://partsregistry.org/cd/BBa_F2620/ter> , <http://partsregistry.org/cd/BBa_F2620/luxR> .
+	<http://sbols.org/v3#nondirectional> <http://partsregistry.org/cd/BBa_F2620/luxR> , <http://partsregistry.org/cd/BBa_F2620/ter> , <http://partsregistry.org/cd/BBa_F2620/pLuxR> , <http://partsregistry.org/cd/BBa_F2620/pTetR> , <http://partsregistry.org/cd/BBa_F2620/rbs> .
 <http://partsregistry.org/cd/BBa_F2620> <http://sbols.org/v3#hasInterface> <http://partsregistry.org/cd/BBa_F2620/Interface1> .

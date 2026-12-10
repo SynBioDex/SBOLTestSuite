@@ -38,19 +38,9 @@
 <http://www.async.ece.utah.edu/Repressor1/RBS> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/Repressor1/RBS_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/Repressor1/RBS_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <urn:f864600d-52c9-459f-bc49-4b4133695b01> .
-<http://www.async.ece.utah.edu/Repressor1/RBS/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/Repressor1/RBS_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<http://www.async.ece.utah.edu/Repressor1/RBS> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/Repressor1/RBS/genericLocation> .
 <http://www.async.ece.utah.edu/Repressor1/BBa_C0040> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <urn:d1e2df30-12bf-499a-85d2-95736ec9a183> .
-<http://www.async.ece.utah.edu/Repressor1/BBa_C0040/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<http://www.async.ece.utah.edu/Repressor1/BBa_C0040> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/Repressor1/BBa_C0040/genericLocation> .
 <http://www.async.ece.utah.edu/Repressor1/RBS_cons_BBa_C0040> a <http://sbols.org/v3#Constraint> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/Repressor1/RBS_cons_BBa_C0040> ;
 	<http://sbols.org/v3#displayId> "RBS_cons_BBa_C0040" ;
@@ -77,19 +67,9 @@
 <http://www.async.ece.utah.edu/Reporter/BBa_E0040> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <urn:3aec1249-b602-47e1-b919-8826ee71d6be> .
-<http://www.async.ece.utah.edu/Reporter/BBa_E0040/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<http://www.async.ece.utah.edu/Reporter/BBa_E0040> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/Reporter/BBa_E0040/genericLocation> .
 <http://www.async.ece.utah.edu/Reporter/rbsB> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/Reporter/rbsB_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/Reporter/rbsB_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <urn:f6071601-1d80-4bd1-9142-21cd931cc545> .
-<http://www.async.ece.utah.edu/Reporter/rbsB/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/Reporter/rbsB_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<http://www.async.ece.utah.edu/Reporter/rbsB> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/Reporter/rbsB/genericLocation> .
 <http://www.async.ece.utah.edu/Reporter/rbsB_cons_BBa_E0040> a <http://sbols.org/v3#Constraint> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/Reporter/rbsB_cons_BBa_E0040> ;
 	<http://sbols.org/v3#displayId> "rbsB_cons_BBa_E0040" ;
@@ -136,19 +116,9 @@
 <http://www.async.ece.utah.edu/pIKERightCasette/Terminator> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> .
-<http://www.async.ece.utah.edu/pIKERightCasette/Terminator/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<http://www.async.ece.utah.edu/pIKERightCasette/Terminator> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/pIKERightCasette/Terminator/genericLocation> .
 <http://www.async.ece.utah.edu/pIKERightCasette/Reporter> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <urn:5596babc-99de-478a-964d-425f14926186> .
-<http://www.async.ece.utah.edu/pIKERightCasette/Reporter/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<http://www.async.ece.utah.edu/pIKERightCasette/Reporter> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/pIKERightCasette/Reporter/genericLocation> .
 <http://www.async.ece.utah.edu/pIKERightCasette/BBa_R0010> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/pIKERightCasette/BBa_R0010_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/pIKERightCasette/BBa_R0010_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <urn:dd88ec76-734a-40eb-8594-a4e26aa7b595> .
@@ -162,11 +132,6 @@
 <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <urn:139fd881-e36b-4b19-acbe-6ed372f18676> .
-<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" ;
-	<http://sbols.org/v3#orientation> <https://identifiers.org/SO:0001030> .
-<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1/genericLocation> .
 <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_cons_Reporter> a <http://sbols.org/v3#Constraint> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_cons_Reporter> ;
 	<http://sbols.org/v3#displayId> "Repressor1_cons_Reporter" ;
@@ -233,22 +198,14 @@
 <http://www.async.ece.utah.edu/partseq_185> <http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
 <http://www.async.ece.utah.edu/partseq_5309> <http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
 <http://www.async.ece.utah.edu/rbsB> <http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
-<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/pIKERightCasette_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/Repressor1/BBa_C0040/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/Repressor1_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/Reporter/rbsB/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/Reporter_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/pIKERightCasette/Terminator/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/pIKERightCasette_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/Repressor1/RBS/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/Repressor1_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/pIKERightCasette/Reporter/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/pIKERightCasette_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://www.async.ece.utah.edu/pIKERightCasette/BBa_R0010/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/pIKERightCasette_seq> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/Reporter/BBa_E0040/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/Reporter_seq> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/Repressor1_seq> a <http://sbols.org/v3#Sequence> ;
+	<http://sbols.org/v3#displayId> "Repressor1_seq" ;
+	<http://sbols.org/v3#encoding> <https://identifiers.org/edam:format_1207> ;
+	<http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
+<http://www.async.ece.utah.edu/Repressor1> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/Repressor1_seq> ;
+	<https://sbols.org/backport/2_3#sbol3TempSequenceURI> <http://www.async.ece.utah.edu/Repressor1_seq> .
 <http://www.async.ece.utah.edu/pIKERightCasette_seq> a <http://sbols.org/v3#Sequence> ;
 	<http://sbols.org/v3#displayId> "pIKERightCasette_seq" ;
 	<http://sbols.org/v3#encoding> <https://identifiers.org/edam:format_1207> ;
@@ -261,21 +218,22 @@
 	<http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
 <http://www.async.ece.utah.edu/Reporter> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/Reporter_seq> ;
 	<https://sbols.org/backport/2_3#sbol3TempSequenceURI> <http://www.async.ece.utah.edu/Reporter_seq> .
-<http://www.async.ece.utah.edu/Repressor1_seq> a <http://sbols.org/v3#Sequence> ;
-	<http://sbols.org/v3#displayId> "Repressor1_seq" ;
-	<http://sbols.org/v3#encoding> <https://identifiers.org/edam:format_1207> ;
-	<http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
-<http://www.async.ece.utah.edu/Repressor1> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/Repressor1_seq> ;
-	<https://sbols.org/backport/2_3#sbol3TempSequenceURI> <http://www.async.ece.utah.edu/Repressor1_seq> .
+<http://www.async.ece.utah.edu/Reporter/BBa_E0040> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/Reporter/BBa_E0040> .\n<http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation> <http://sbols.org/v2#displayId> \"BBa_E0040_annotation\" .\n<http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation> .\n<http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:3aec1249-b602-47e1-b919-8826ee71d6be> .\n<http://www.async.ece.utah.edu/Reporter> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/Reporter/BBa_E0040_annotation> ." .
+<http://www.async.ece.utah.edu/Reporter/rbsB> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/Reporter/rbsB_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/Reporter/rbsB_annotation/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<http://www.async.ece.utah.edu/Reporter/rbsB_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/Reporter/rbsB_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/Reporter/rbsB_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/Reporter/rbsB_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/Reporter/rbsB> .\n<http://www.async.ece.utah.edu/Reporter/rbsB_annotation> <http://sbols.org/v2#displayId> \"rbsB_annotation\" .\n<http://www.async.ece.utah.edu/Reporter/rbsB_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/Reporter/rbsB_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/Reporter/rbsB_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/Reporter/rbsB_annotation> .\n<http://www.async.ece.utah.edu/Reporter/rbsB_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/Reporter/rbsB_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:f6071601-1d80-4bd1-9142-21cd931cc545> .\n<http://www.async.ece.utah.edu/Reporter> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/Reporter/rbsB_annotation> ." .
+<http://www.async.ece.utah.edu/Repressor1/BBa_C0040> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/Repressor1/BBa_C0040> .\n<http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation> <http://sbols.org/v2#displayId> \"BBa_C0040_annotation\" .\n<http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation> .\n<http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:d1e2df30-12bf-499a-85d2-95736ec9a183> .\n<http://www.async.ece.utah.edu/Repressor1> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/Repressor1/BBa_C0040_annotation> ." .
+<http://www.async.ece.utah.edu/Repressor1/RBS> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/Repressor1/RBS_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/Repressor1/RBS_annotation/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<http://www.async.ece.utah.edu/Repressor1/RBS_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/Repressor1/RBS_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/Repressor1/RBS_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/Repressor1/RBS_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/Repressor1/RBS> .\n<http://www.async.ece.utah.edu/Repressor1/RBS_annotation> <http://sbols.org/v2#displayId> \"RBS_annotation\" .\n<http://www.async.ece.utah.edu/Repressor1/RBS_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/Repressor1/RBS_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/Repressor1/RBS_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/Repressor1/RBS_annotation> .\n<http://www.async.ece.utah.edu/Repressor1/RBS_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/Repressor1/RBS_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:f864600d-52c9-459f-bc49-4b4133695b01> .\n<http://www.async.ece.utah.edu/Repressor1> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/Repressor1/RBS_annotation> ." .
+<http://www.async.ece.utah.edu/pIKERightCasette/Reporter> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/pIKERightCasette/Reporter> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation> <http://sbols.org/v2#displayId> \"Reporter_annotation\" .\n<http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:5596babc-99de-478a-964d-425f14926186> .\n<http://www.async.ece.utah.edu/pIKERightCasette> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/pIKERightCasette/Reporter_annotation> ." .
+<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation> <http://sbols.org/v2#displayId> \"Repressor1_annotation\" .\n<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:139fd881-e36b-4b19-acbe-6ed372f18676> .\n<http://www.async.ece.utah.edu/pIKERightCasette> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1_annotation> ." .
+<http://www.async.ece.utah.edu/pIKERightCasette/Terminator> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation/genericLocation> <http://sbols.org/v2#orientation> <http://sbols.org/v2#inline> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/pIKERightCasette/Terminator> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation> <http://sbols.org/v2#displayId> \"Terminator_annotation\" .\n<http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <urn:663cb06c-ae84-4eb6-aca1-bd7c83ed32cb> .\n<http://www.async.ece.utah.edu/pIKERightCasette> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/pIKERightCasette/Terminator_annotation> ." .
 <http://www.async.ece.utah.edu/Reporter/Interface1> a <http://sbols.org/v3#Interface> ;
 	<http://sbols.org/v3#displayId> "Interface1" ;
-	<http://sbols.org/v3#nondirectional> <http://www.async.ece.utah.edu/Reporter/BBa_E0040> , <http://www.async.ece.utah.edu/Reporter/rbsB> .
+	<http://sbols.org/v3#nondirectional> <http://www.async.ece.utah.edu/Reporter/rbsB> , <http://www.async.ece.utah.edu/Reporter/BBa_E0040> .
 <http://www.async.ece.utah.edu/Reporter> <http://sbols.org/v3#hasInterface> <http://www.async.ece.utah.edu/Reporter/Interface1> .
+<http://www.async.ece.utah.edu/pIKERightCasette/Interface1> a <http://sbols.org/v3#Interface> ;
+	<http://sbols.org/v3#displayId> "Interface1" ;
+	<http://sbols.org/v3#nondirectional> <http://www.async.ece.utah.edu/pIKERightCasette/Reporter> , <http://www.async.ece.utah.edu/pIKERightCasette/BBa_R0010> , <http://www.async.ece.utah.edu/pIKERightCasette/Terminator> , <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1> .
+<http://www.async.ece.utah.edu/pIKERightCasette> <http://sbols.org/v3#hasInterface> <http://www.async.ece.utah.edu/pIKERightCasette/Interface1> .
 <http://www.async.ece.utah.edu/Repressor1/Interface1> a <http://sbols.org/v3#Interface> ;
 	<http://sbols.org/v3#displayId> "Interface1" ;
 	<http://sbols.org/v3#nondirectional> <http://www.async.ece.utah.edu/Repressor1/BBa_C0040> , <http://www.async.ece.utah.edu/Repressor1/RBS> .
 <http://www.async.ece.utah.edu/Repressor1> <http://sbols.org/v3#hasInterface> <http://www.async.ece.utah.edu/Repressor1/Interface1> .
-<http://www.async.ece.utah.edu/pIKERightCasette/Interface1> a <http://sbols.org/v3#Interface> ;
-	<http://sbols.org/v3#displayId> "Interface1" ;
-	<http://sbols.org/v3#nondirectional> <http://www.async.ece.utah.edu/pIKERightCasette/Repressor1> , <http://www.async.ece.utah.edu/pIKERightCasette/Reporter> , <http://www.async.ece.utah.edu/pIKERightCasette/BBa_R0010> , <http://www.async.ece.utah.edu/pIKERightCasette/Terminator> .
-<http://www.async.ece.utah.edu/pIKERightCasette> <http://sbols.org/v3#hasInterface> <http://www.async.ece.utah.edu/pIKERightCasette/Interface1> .

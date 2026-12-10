@@ -428,10 +428,6 @@
 <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_187_1> .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565166> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565166_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565166_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565166> .
@@ -445,10 +441,6 @@
 <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_192_6> .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565172> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565172_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565172_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565172> .
@@ -482,17 +474,9 @@
 <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_161_3> .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_5114_1> .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/component9> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation36> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation36> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565221> .
@@ -526,10 +510,6 @@
 <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_151_2> .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/component6> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation23> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation23> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565188> .
@@ -583,10 +563,6 @@
 <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_145_5> .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565231> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565231_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565231_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565231> .
@@ -600,10 +576,6 @@
 <http://www.async.ece.utah.edu/BBa_T9002/component3> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation14> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation14> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_5339_2> .
-<http://www.async.ece.utah.edu/BBa_T9002/component3/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation14/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/component3> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/component3/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565209> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565209_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565209_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565209> .
@@ -637,17 +609,9 @@
 <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_5339_2> .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_603_4> .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565207> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565207_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565207_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565207> .
@@ -671,10 +635,6 @@
 <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_5309_8> .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565187> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565187_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565187_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565187> .
@@ -738,10 +698,6 @@
 <http://www.async.ece.utah.edu/BBa_T9002/component1> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation10> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation10> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_145_10> .
-<http://www.async.ece.utah.edu/BBa_T9002/component1/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation10/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/component1> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/component1/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/component12> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation44> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation44> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565240> .
@@ -755,10 +711,6 @@
 <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_149_7> .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565168> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565168_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565168_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565168> .
@@ -792,10 +744,6 @@
 <http://www.async.ece.utah.edu/BBa_T9002/component0> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation9> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation9> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_603_9> .
-<http://www.async.ece.utah.edu/BBa_T9002/component0/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation9/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/component0> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/component0/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565191> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565191_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565191_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565191> .
@@ -819,17 +767,9 @@
 <http://www.async.ece.utah.edu/BBa_T9002/RFC_10> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/sc_5591_1_1> .
-<http://www.async.ece.utah.edu/BBa_T9002/RFC_10/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/RFC_10> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/RFC_10/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/component2> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation13> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation13> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_5114_1> .
-<http://www.async.ece.utah.edu/BBa_T9002/component2/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/annotation13/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://www.async.ece.utah.edu/BBa_T9002/component2> <http://sbols.org/v3#hasLocation> <http://www.async.ece.utah.edu/BBa_T9002/component2/genericLocation> .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565186> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565186_annotation> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://www.async.ece.utah.edu/BBa_T9002/f_1565186_annotation> ;
 	<http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/f_1565186> .
@@ -1075,105 +1015,90 @@
 <http://www.async.ece.utah.edu/f_1565253> <http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
 <http://www.async.ece.utah.edu/partseq_5591> <http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
 <http://www.async.ece.utah.edu/scarseq_1> <http://sbols.org/v3#hasNamespace> <http://www.async.ece.utah.edu> .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565208/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component3/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565209/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565167/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565187/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565189/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component12/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565197/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565253/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component13/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565172/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component9/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component5/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component1/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565220/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565233/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565186/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565223/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+<http://www.async.ece.utah.edu/BBa_T9002/component10/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://www.async.ece.utah.edu/BBa_T9002/component6/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565209/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565252/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565253/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565187/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565166/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565164/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/component9/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565233/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565190/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565191/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565167/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/component5/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565207/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565168/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component11/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component0/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component2/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://www.async.ece.utah.edu/BBa_T9002/f_1565224/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565241/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565166/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565252/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565222/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565164/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565231/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component7/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565191/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/RFC_10/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+<http://www.async.ece.utah.edu/BBa_T9002/component12/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://www.async.ece.utah.edu/BBa_T9002/component4/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+<http://www.async.ece.utah.edu/BBa_T9002/component7/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565251/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565223/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034/genericLocation> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565241/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/component10/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://www.async.ece.utah.edu/BBa_T9002/f_1565190/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565186/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://www.async.ece.utah.edu/BBa_T9002/component8/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565231/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565208/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/component11/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565189/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565197/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/component13/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565251/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565220/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/f_1565222/range> <http://sbols.org/v3#hasSequence> <http://www.async.ece.utah.edu/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation> <http://sbols.org/v2#displayId> \"BBa_B0010_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_603_4> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation> <http://sbols.org/v2#displayId> \"BBa_B0012_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_145_5> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation> <http://sbols.org/v2#displayId> \"BBa_B0032_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_149_7> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation> <http://sbols.org/v2#displayId> \"BBa_B0034_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_151_2> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation> <http://sbols.org/v2#displayId> \"BBa_C0062_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_161_3> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation> <http://sbols.org/v2#displayId> \"BBa_E0040_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_5309_8> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation> <http://sbols.org/v2#displayId> \"BBa_E0240_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_5339_2> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation> <http://sbols.org/v2#displayId> \"BBa_F2620_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_5114_1> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation> <http://sbols.org/v2#displayId> \"BBa_R0040_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_187_1> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation> <http://sbols.org/v2#displayId> \"BBa_R0062_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_192_6> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/RFC_10> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/RFC_10> .\n<http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation> <http://sbols.org/v2#displayId> \"RFC_10_annotation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/sc_5591_1_1> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/RFC_10_annotation> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/component1> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/annotation10/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation10/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/annotation10/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation10/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation10> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/component1> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation10> <http://sbols.org/v2#displayId> \"annotation10\" .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation10> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/annotation10/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation10> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/annotation10> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation10> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_145_10> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/annotation10> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/component2> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/annotation13/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation13/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/annotation13/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation13/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation13> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/component2> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation13> <http://sbols.org/v2#displayId> \"annotation13\" .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation13> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/annotation13/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation13> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/annotation13> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation13> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation13> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_5114_1> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/annotation13> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/component3> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/annotation14/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation14/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/annotation14/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation14/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation14> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/component3> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation14> <http://sbols.org/v2#displayId> \"annotation14\" .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation14> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/annotation14/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation14> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/annotation14> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation14> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_5339_2> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/annotation14> ." .
+<http://www.async.ece.utah.edu/BBa_T9002/component0> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://www.async.ece.utah.edu/BBa_T9002/annotation9/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation9/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/annotation9/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation9/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation9> <http://sbols.org/v2#component> <http://www.async.ece.utah.edu/BBa_T9002/component0> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation9> <http://sbols.org/v2#displayId> \"annotation9\" .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation9> <http://sbols.org/v2#location> <http://www.async.ece.utah.edu/BBa_T9002/annotation9/genericLocation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation9> <http://sbols.org/v2#persistentIdentity> <http://www.async.ece.utah.edu/BBa_T9002/annotation9> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://www.async.ece.utah.edu/BBa_T9002/annotation9> <http://www.w3.org/ns/prov#wasDerivedFrom> <http://partsregistry.org/anot/an_5591_603_9> .\n<http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://www.async.ece.utah.edu/BBa_T9002/annotation9> ." .
 <http://www.async.ece.utah.edu/BBa_T9002/Interface1> a <http://sbols.org/v3#Interface> ;
 	<http://sbols.org/v3#displayId> "Interface1" ;
-	<http://sbols.org/v3#nondirectional> <http://www.async.ece.utah.edu/BBa_T9002/f_1565252> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565172> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565164> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565187> , <http://www.async.ece.utah.edu/BBa_T9002/component4> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010> , <http://www.async.ece.utah.edu/BBa_T9002/component11> , <http://www.async.ece.utah.edu/BBa_T9002/component2> , <http://www.async.ece.utah.edu/BBa_T9002/component8> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565186> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062> , <http://www.async.ece.utah.edu/BBa_T9002/component6> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565191> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565189> , <http://www.async.ece.utah.edu/BBa_T9002/component3> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565168> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565224> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565209> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565253> , <http://www.async.ece.utah.edu/BBa_T9002/component5> , <http://www.async.ece.utah.edu/BBa_T9002/component9> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565233> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565166> , <http://www.async.ece.utah.edu/BBa_T9002/component12> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565220> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565197> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565208> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620> , <http://www.async.ece.utah.edu/BBa_T9002/component0> , <http://www.async.ece.utah.edu/BBa_T9002/component7> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565241> , <http://www.async.ece.utah.edu/BBa_T9002/component10> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040> , <http://www.async.ece.utah.edu/BBa_T9002/component1> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565231> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565207> , <http://www.async.ece.utah.edu/BBa_T9002/component13> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565190> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565222> , <http://www.async.ece.utah.edu/BBa_T9002/RFC_10> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565223> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565251> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565167> .
+	<http://sbols.org/v3#nondirectional> <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0240> , <http://www.async.ece.utah.edu/BBa_T9002/component1> , <http://www.async.ece.utah.edu/BBa_T9002/component4> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_C0062> , <http://www.async.ece.utah.edu/BBa_T9002/component6> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565253> , <http://www.async.ece.utah.edu/BBa_T9002/component13> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0062> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565186> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565189> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565233> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565166> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0034> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565208> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565190> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565224> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565231> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565241> , <http://www.async.ece.utah.edu/BBa_T9002/RFC_10> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_F2620> , <http://www.async.ece.utah.edu/BBa_T9002/component11> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0032> , <http://www.async.ece.utah.edu/BBa_T9002/component7> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565164> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565222> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_R0040> , <http://www.async.ece.utah.edu/BBa_T9002/component2> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565187> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565207> , <http://www.async.ece.utah.edu/BBa_T9002/component12> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565209> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565223> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565168> , <http://www.async.ece.utah.edu/BBa_T9002/component10> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565167> , <http://www.async.ece.utah.edu/BBa_T9002/component8> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565191> , <http://www.async.ece.utah.edu/BBa_T9002/component9> , <http://www.async.ece.utah.edu/BBa_T9002/component0> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565197> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565252> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0012> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_E0040> , <http://www.async.ece.utah.edu/BBa_T9002/component5> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565172> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565220> , <http://www.async.ece.utah.edu/BBa_T9002/f_1565251> , <http://www.async.ece.utah.edu/BBa_T9002/BBa_B0010> , <http://www.async.ece.utah.edu/BBa_T9002/component3> .
 <http://www.async.ece.utah.edu/BBa_T9002> <http://sbols.org/v3#hasInterface> <http://www.async.ece.utah.edu/BBa_T9002/Interface1> .

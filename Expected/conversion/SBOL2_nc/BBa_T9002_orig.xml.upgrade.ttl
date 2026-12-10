@@ -468,10 +468,6 @@
 <http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v3#hasFeature> <http://partsregistry.org/part/BBa_T9002/component24> .
 <http://partsregistry.org/part/BBa_T9002/component8> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_603_9> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_603_9> .
-<http://partsregistry.org/part/BBa_T9002/component8/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_603_9/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component8> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component8/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component32> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/f_1565208> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/f_1565208> .
 <http://partsregistry.org/part/BBa_T9002/component32/range> a <http://sbols.org/v3#Range> ;
@@ -546,10 +542,6 @@
 <http://partsregistry.org/part/BBa_T9002/component44> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component44/range> .
 <http://partsregistry.org/part/BBa_T9002/component1> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_151_2> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_151_2> .
-<http://partsregistry.org/part/BBa_T9002/component1/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_151_2/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component1> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component1/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component17> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/f_1565166> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/f_1565166> .
 <http://partsregistry.org/part/BBa_T9002/component17/range> a <http://sbols.org/v3#Range> ;
@@ -561,10 +553,6 @@
 <http://partsregistry.org/part/BBa_T9002/component17> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component17/range> .
 <http://partsregistry.org/part/BBa_T9002/component2> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_161_3> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_161_3> .
-<http://partsregistry.org/part/BBa_T9002/component2/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_161_3/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component2> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component2/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component36> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/f_1565222> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/f_1565222> .
 <http://partsregistry.org/part/BBa_T9002/component36/range> a <http://sbols.org/v3#Range> ;
@@ -585,16 +573,8 @@
 <http://partsregistry.org/part/BBa_T9002/component43> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component43/range> .
 <http://partsregistry.org/part/BBa_T9002/component14> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/sc_5591_1_1> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/sc_5591_1_1> .
-<http://partsregistry.org/part/BBa_T9002/component14/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/sc_5591_1_1/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component14> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component14/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component10> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_5114_1> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_5114_1> .
-<http://partsregistry.org/part/BBa_T9002/component10/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_5114_1/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component10> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component10/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component41> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/f_1565233> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/f_1565233> .
 <http://partsregistry.org/part/BBa_T9002/component41/range> a <http://sbols.org/v3#Range> ;
@@ -615,10 +595,6 @@
 <http://partsregistry.org/part/BBa_T9002/component19> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component19/range> .
 <http://partsregistry.org/part/BBa_T9002/component7> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_5309_8> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_5309_8> .
-<http://partsregistry.org/part/BBa_T9002/component7/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_5309_8/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component7> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component7/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component22> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/f_1565188> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/f_1565188> .
 <http://partsregistry.org/part/BBa_T9002/component22/range> a <http://sbols.org/v3#Range> ;
@@ -702,10 +678,6 @@
 <http://partsregistry.org/part/BBa_T9002/component38> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component38/range> .
 <http://partsregistry.org/part/BBa_T9002/component0> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_187_1> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_187_1> .
-<http://partsregistry.org/part/BBa_T9002/component0/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_187_1/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component0> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component0/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component21> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/f_1565172> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/f_1565172> .
 <http://partsregistry.org/part/BBa_T9002/component21/range> a <http://sbols.org/v3#Range> ;
@@ -726,16 +698,8 @@
 <http://partsregistry.org/part/BBa_T9002/component27> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component27/range> .
 <http://partsregistry.org/part/BBa_T9002/component11> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_5339_2> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_5339_2> .
-<http://partsregistry.org/part/BBa_T9002/component11/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_5339_2/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component11> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component11/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component9> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_145_10> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_145_10> .
-<http://partsregistry.org/part/BBa_T9002/component9/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_145_10/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component9> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component9/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component18> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/f_1565167> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/f_1565167> .
 <http://partsregistry.org/part/BBa_T9002/component18/range> a <http://sbols.org/v3#Range> ;
@@ -765,10 +729,6 @@
 <http://partsregistry.org/part/BBa_T9002/component23> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component23/range> .
 <http://partsregistry.org/part/BBa_T9002/component5> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_192_6> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_192_6> .
-<http://partsregistry.org/part/BBa_T9002/component5/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_192_6/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component5> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component5/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component31> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/f_1565207> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/f_1565207> .
 <http://partsregistry.org/part/BBa_T9002/component31/range> a <http://sbols.org/v3#Range> ;
@@ -825,22 +785,10 @@
 <http://partsregistry.org/part/BBa_T9002/component48> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component48/range> .
 <http://partsregistry.org/part/BBa_T9002/component4> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_145_5> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_145_5> .
-<http://partsregistry.org/part/BBa_T9002/component4/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_145_5/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component4> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component4/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component6> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_149_7> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_149_7> .
-<http://partsregistry.org/part/BBa_T9002/component6/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_149_7/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component6> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component6/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component3> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/an_5591_603_4> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_603_4> .
-<http://partsregistry.org/part/BBa_T9002/component3/genericLocation> a <http://sbols.org/v3#Location> ;
-	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/an_5591_603_4/genericLocation> ;
-	<http://sbols.org/v3#displayId> "genericLocation" .
-<http://partsregistry.org/part/BBa_T9002/component3> <http://sbols.org/v3#hasLocation> <http://partsregistry.org/part/BBa_T9002/component3/genericLocation> .
 <http://partsregistry.org/part/BBa_T9002/component28> <https://sbols.org/backport/2_3#sbol2OriginalSequenceAnnotationURI> <http://partsregistry.org/anot/f_1565196> ;
 	<https://sbols.org/backport/2_3#sbol2OriginalURI> <http://partsregistry.org/anot/f_1565196> .
 <http://partsregistry.org/part/BBa_T9002/component28/range> a <http://sbols.org/v3#Range> ;
@@ -969,101 +917,88 @@
 <http://partsregistry.org/part/RFC_10> <http://sbols.org/v3#hasNamespace> <http://partsregistry.org/part> .
 <http://partsregistry.org/seq/partseq_5591> <http://sbols.org/v3#hasNamespace> <http://partsregistry.org> .
 <http://partsregistry.org/seq/scarseq_1> <http://sbols.org/v3#hasNamespace> <http://partsregistry.org> .
-<http://partsregistry.org/part/BBa_T9002/component4/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component17/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component46/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component8/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component38/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component48/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component6/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component28/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component35/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://partsregistry.org/part/BBa_T9002/component33/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component25/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component10/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component19/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component44/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component24/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://partsregistry.org/part/BBa_T9002/component15/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component21/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component20/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component41/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component11/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component42/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component3/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component36/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component37/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component45/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component43/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component23/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component30/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component26/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component1/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component2/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component40/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component7/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component0/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component32/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://partsregistry.org/part/BBa_T9002/component16/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component27/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component9/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component5/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component22/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component31/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component39/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
-	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component18/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://partsregistry.org/part/BBa_T9002/component47/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component14/genericLocation> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+<http://partsregistry.org/part/BBa_T9002/component22/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
-<http://partsregistry.org/part/BBa_T9002/component29/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+<http://partsregistry.org/part/BBa_T9002/component20/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component26/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component17/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component35/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component23/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component19/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component38/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component31/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component30/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component44/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component42/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component37/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component24/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
 <http://partsregistry.org/part/BBa_T9002/component34/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
 	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component40/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component18/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component25/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component27/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component21/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component48/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component39/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component36/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component45/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component46/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component32/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component28/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component43/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component41/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component29/range> <http://sbols.org/v3#hasSequence> <http://partsregistry.org/seq/partseq_5591> ;
+	<https://sbols.org/backport/2_3#sbol2LocationSequenceNull> true .
+<http://partsregistry.org/part/BBa_T9002/component9> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_145_10/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_145_10/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_145_10/genericLocation> .\n<http://partsregistry.org/anot/an_5591_145_10/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_145_10> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component9> .\n<http://partsregistry.org/anot/an_5591_145_10> <http://sbols.org/v2#displayId> \"annotation10\" .\n<http://partsregistry.org/anot/an_5591_145_10> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_145_10/genericLocation> .\n<http://partsregistry.org/anot/an_5591_145_10> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_145_10> .\n<http://partsregistry.org/anot/an_5591_145_10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_145_10> ." .
+<http://partsregistry.org/part/BBa_T9002/component4> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_145_5/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_145_5/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_145_5/genericLocation> .\n<http://partsregistry.org/anot/an_5591_145_5/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_145_5> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component4> .\n<http://partsregistry.org/anot/an_5591_145_5> <http://sbols.org/v2#displayId> \"annotation5\" .\n<http://partsregistry.org/anot/an_5591_145_5> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_145_5/genericLocation> .\n<http://partsregistry.org/anot/an_5591_145_5> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_145_5> .\n<http://partsregistry.org/anot/an_5591_145_5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_145_5> ." .
+<http://partsregistry.org/part/BBa_T9002/component6> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_149_7/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_149_7/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_149_7/genericLocation> .\n<http://partsregistry.org/anot/an_5591_149_7/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_149_7> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component6> .\n<http://partsregistry.org/anot/an_5591_149_7> <http://sbols.org/v2#displayId> \"annotation7\" .\n<http://partsregistry.org/anot/an_5591_149_7> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_149_7/genericLocation> .\n<http://partsregistry.org/anot/an_5591_149_7> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_149_7> .\n<http://partsregistry.org/anot/an_5591_149_7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_149_7> ." .
+<http://partsregistry.org/part/BBa_T9002/component1> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_151_2/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_151_2/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_151_2/genericLocation> .\n<http://partsregistry.org/anot/an_5591_151_2/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_151_2> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component1> .\n<http://partsregistry.org/anot/an_5591_151_2> <http://sbols.org/v2#displayId> \"annotation2\" .\n<http://partsregistry.org/anot/an_5591_151_2> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_151_2/genericLocation> .\n<http://partsregistry.org/anot/an_5591_151_2> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_151_2> .\n<http://partsregistry.org/anot/an_5591_151_2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_151_2> ." .
+<http://partsregistry.org/part/BBa_T9002/component2> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_161_3/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_161_3/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_161_3/genericLocation> .\n<http://partsregistry.org/anot/an_5591_161_3/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_161_3> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component2> .\n<http://partsregistry.org/anot/an_5591_161_3> <http://sbols.org/v2#displayId> \"annotation3\" .\n<http://partsregistry.org/anot/an_5591_161_3> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_161_3/genericLocation> .\n<http://partsregistry.org/anot/an_5591_161_3> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_161_3> .\n<http://partsregistry.org/anot/an_5591_161_3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_161_3> ." .
+<http://partsregistry.org/part/BBa_T9002/component0> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_187_1/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_187_1/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_187_1/genericLocation> .\n<http://partsregistry.org/anot/an_5591_187_1/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_187_1> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component0> .\n<http://partsregistry.org/anot/an_5591_187_1> <http://sbols.org/v2#displayId> \"annotation1\" .\n<http://partsregistry.org/anot/an_5591_187_1> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_187_1/genericLocation> .\n<http://partsregistry.org/anot/an_5591_187_1> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_187_1> .\n<http://partsregistry.org/anot/an_5591_187_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_187_1> ." .
+<http://partsregistry.org/part/BBa_T9002/component5> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_192_6/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_192_6/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_192_6/genericLocation> .\n<http://partsregistry.org/anot/an_5591_192_6/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_192_6> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component5> .\n<http://partsregistry.org/anot/an_5591_192_6> <http://sbols.org/v2#displayId> \"annotation6\" .\n<http://partsregistry.org/anot/an_5591_192_6> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_192_6/genericLocation> .\n<http://partsregistry.org/anot/an_5591_192_6> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_192_6> .\n<http://partsregistry.org/anot/an_5591_192_6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_192_6> ." .
+<http://partsregistry.org/part/BBa_T9002/component10> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_5114_1/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_5114_1/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_5114_1/genericLocation> .\n<http://partsregistry.org/anot/an_5591_5114_1/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_5114_1> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component10> .\n<http://partsregistry.org/anot/an_5591_5114_1> <http://sbols.org/v2#displayId> \"annotation11\" .\n<http://partsregistry.org/anot/an_5591_5114_1> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_5114_1/genericLocation> .\n<http://partsregistry.org/anot/an_5591_5114_1> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_5114_1> .\n<http://partsregistry.org/anot/an_5591_5114_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_5114_1> ." .
+<http://partsregistry.org/part/BBa_T9002/component7> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_5309_8/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_5309_8/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_5309_8/genericLocation> .\n<http://partsregistry.org/anot/an_5591_5309_8/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_5309_8> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component7> .\n<http://partsregistry.org/anot/an_5591_5309_8> <http://sbols.org/v2#displayId> \"annotation8\" .\n<http://partsregistry.org/anot/an_5591_5309_8> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_5309_8/genericLocation> .\n<http://partsregistry.org/anot/an_5591_5309_8> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_5309_8> .\n<http://partsregistry.org/anot/an_5591_5309_8> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_5309_8> ." .
+<http://partsregistry.org/part/BBa_T9002/component11> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_5339_2/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_5339_2/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_5339_2/genericLocation> .\n<http://partsregistry.org/anot/an_5591_5339_2/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_5339_2> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component11> .\n<http://partsregistry.org/anot/an_5591_5339_2> <http://sbols.org/v2#displayId> \"annotation12\" .\n<http://partsregistry.org/anot/an_5591_5339_2> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_5339_2/genericLocation> .\n<http://partsregistry.org/anot/an_5591_5339_2> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_5339_2> .\n<http://partsregistry.org/anot/an_5591_5339_2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_5339_2> ." .
+<http://partsregistry.org/part/BBa_T9002/component3> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_603_4/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_603_4/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_603_4/genericLocation> .\n<http://partsregistry.org/anot/an_5591_603_4/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_603_4> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component3> .\n<http://partsregistry.org/anot/an_5591_603_4> <http://sbols.org/v2#displayId> \"annotation4\" .\n<http://partsregistry.org/anot/an_5591_603_4> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_603_4/genericLocation> .\n<http://partsregistry.org/anot/an_5591_603_4> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_603_4> .\n<http://partsregistry.org/anot/an_5591_603_4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_603_4> ." .
+<http://partsregistry.org/part/BBa_T9002/component8> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/an_5591_603_9/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/an_5591_603_9/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_603_9/genericLocation> .\n<http://partsregistry.org/anot/an_5591_603_9/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/an_5591_603_9> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component8> .\n<http://partsregistry.org/anot/an_5591_603_9> <http://sbols.org/v2#displayId> \"annotation9\" .\n<http://partsregistry.org/anot/an_5591_603_9> <http://sbols.org/v2#location> <http://partsregistry.org/anot/an_5591_603_9/genericLocation> .\n<http://partsregistry.org/anot/an_5591_603_9> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/an_5591_603_9> .\n<http://partsregistry.org/anot/an_5591_603_9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/an_5591_603_9> ." .
+<http://partsregistry.org/part/BBa_T9002/component14> <https://sbols.org/backport/2_3#sbol2OriginalLocationRdf> "<http://partsregistry.org/anot/sc_5591_1_1/genericLocation> <http://sbols.org/v2#displayId> \"genericLocation\" .\n<http://partsregistry.org/anot/sc_5591_1_1/genericLocation> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/sc_5591_1_1/genericLocation> .\n<http://partsregistry.org/anot/sc_5591_1_1/genericLocation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#GenericLocation> .\n<http://partsregistry.org/anot/sc_5591_1_1> <http://sbols.org/v2#component> <http://partsregistry.org/part/BBa_T9002/component14> .\n<http://partsregistry.org/anot/sc_5591_1_1> <http://sbols.org/v2#displayId> \"annotation15\" .\n<http://partsregistry.org/anot/sc_5591_1_1> <http://sbols.org/v2#location> <http://partsregistry.org/anot/sc_5591_1_1/genericLocation> .\n<http://partsregistry.org/anot/sc_5591_1_1> <http://sbols.org/v2#persistentIdentity> <http://partsregistry.org/anot/sc_5591_1_1> .\n<http://partsregistry.org/anot/sc_5591_1_1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://sbols.org/v2#SequenceAnnotation> .\n<http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v2#sequenceAnnotation> <http://partsregistry.org/anot/sc_5591_1_1> ." .
 <http://partsregistry.org/part/BBa_T9002/Interface1> a <http://sbols.org/v3#Interface> ;
 	<http://sbols.org/v3#displayId> "Interface1" ;
-	<http://sbols.org/v3#nondirectional> <http://partsregistry.org/part/BBa_T9002/component38> , <http://partsregistry.org/part/BBa_T9002/component16> , <http://partsregistry.org/part/BBa_T9002/component10> , <http://partsregistry.org/part/BBa_T9002/component42> , <http://partsregistry.org/part/BBa_T9002/component17> , <http://partsregistry.org/part/BBa_T9002/component19> , <http://partsregistry.org/part/BBa_T9002/component7> , <http://partsregistry.org/part/BBa_T9002/component26> , <http://partsregistry.org/part/BBa_T9002/component33> , <http://partsregistry.org/part/BBa_T9002/component32> , <http://partsregistry.org/part/BBa_T9002/component25> , <http://partsregistry.org/part/BBa_T9002/component48> , <http://partsregistry.org/part/BBa_T9002/component41> , <http://partsregistry.org/part/BBa_T9002/component21> , <http://partsregistry.org/part/BBa_T9002/component27> , <http://partsregistry.org/part/BBa_T9002/component8> , <http://partsregistry.org/part/BBa_T9002/component22> , <http://partsregistry.org/part/BBa_T9002/component15> , <http://partsregistry.org/part/BBa_T9002/component47> , <http://partsregistry.org/part/BBa_T9002/component1> , <http://partsregistry.org/part/BBa_T9002/component36> , <http://partsregistry.org/part/BBa_T9002/component11> , <http://partsregistry.org/part/BBa_T9002/component35> , <http://partsregistry.org/part/BBa_T9002/component20> , <http://partsregistry.org/part/BBa_T9002/component23> , <http://partsregistry.org/part/BBa_T9002/component31> , <http://partsregistry.org/part/BBa_T9002/component12> , <http://partsregistry.org/part/BBa_T9002/component0> , <http://partsregistry.org/part/BBa_T9002/component4> , <http://partsregistry.org/part/BBa_T9002/component37> , <http://partsregistry.org/part/BBa_T9002/component9> , <http://partsregistry.org/part/BBa_T9002/component2> , <http://partsregistry.org/part/BBa_T9002/component29> , <http://partsregistry.org/part/BBa_T9002/component6> , <http://partsregistry.org/part/BBa_T9002/component46> , <http://partsregistry.org/part/BBa_T9002/component45> , <http://partsregistry.org/part/BBa_T9002/component40> , <http://partsregistry.org/part/BBa_T9002/component13> , <http://partsregistry.org/part/BBa_T9002/component18> , <http://partsregistry.org/part/BBa_T9002/component39> , <http://partsregistry.org/part/BBa_T9002/component43> , <http://partsregistry.org/part/BBa_T9002/component14> , <http://partsregistry.org/part/BBa_T9002/component30> , <http://partsregistry.org/part/BBa_T9002/component3> , <http://partsregistry.org/part/BBa_T9002/component5> , <http://partsregistry.org/part/BBa_T9002/component28> , <http://partsregistry.org/part/BBa_T9002/component44> , <http://partsregistry.org/part/BBa_T9002/component34> , <http://partsregistry.org/part/BBa_T9002/component24> .
+	<http://sbols.org/v3#nondirectional> <http://partsregistry.org/part/BBa_T9002/component16> , <http://partsregistry.org/part/BBa_T9002/component26> , <http://partsregistry.org/part/BBa_T9002/component22> , <http://partsregistry.org/part/BBa_T9002/component34> , <http://partsregistry.org/part/BBa_T9002/component1> , <http://partsregistry.org/part/BBa_T9002/component48> , <http://partsregistry.org/part/BBa_T9002/component43> , <http://partsregistry.org/part/BBa_T9002/component27> , <http://partsregistry.org/part/BBa_T9002/component23> , <http://partsregistry.org/part/BBa_T9002/component19> , <http://partsregistry.org/part/BBa_T9002/component38> , <http://partsregistry.org/part/BBa_T9002/component36> , <http://partsregistry.org/part/BBa_T9002/component21> , <http://partsregistry.org/part/BBa_T9002/component15> , <http://partsregistry.org/part/BBa_T9002/component46> , <http://partsregistry.org/part/BBa_T9002/component35> , <http://partsregistry.org/part/BBa_T9002/component13> , <http://partsregistry.org/part/BBa_T9002/component37> , <http://partsregistry.org/part/BBa_T9002/component24> , <http://partsregistry.org/part/BBa_T9002/component42> , <http://partsregistry.org/part/BBa_T9002/component12> , <http://partsregistry.org/part/BBa_T9002/component40> , <http://partsregistry.org/part/BBa_T9002/component29> , <http://partsregistry.org/part/BBa_T9002/component10> , <http://partsregistry.org/part/BBa_T9002/component6> , <http://partsregistry.org/part/BBa_T9002/component44> , <http://partsregistry.org/part/BBa_T9002/component30> , <http://partsregistry.org/part/BBa_T9002/component17> , <http://partsregistry.org/part/BBa_T9002/component0> , <http://partsregistry.org/part/BBa_T9002/component28> , <http://partsregistry.org/part/BBa_T9002/component33> , <http://partsregistry.org/part/BBa_T9002/component3> , <http://partsregistry.org/part/BBa_T9002/component47> , <http://partsregistry.org/part/BBa_T9002/component11> , <http://partsregistry.org/part/BBa_T9002/component45> , <http://partsregistry.org/part/BBa_T9002/component20> , <http://partsregistry.org/part/BBa_T9002/component14> , <http://partsregistry.org/part/BBa_T9002/component41> , <http://partsregistry.org/part/BBa_T9002/component25> , <http://partsregistry.org/part/BBa_T9002/component31> , <http://partsregistry.org/part/BBa_T9002/component8> , <http://partsregistry.org/part/BBa_T9002/component39> , <http://partsregistry.org/part/BBa_T9002/component5> , <http://partsregistry.org/part/BBa_T9002/component7> , <http://partsregistry.org/part/BBa_T9002/component32> , <http://partsregistry.org/part/BBa_T9002/component18> , <http://partsregistry.org/part/BBa_T9002/component4> , <http://partsregistry.org/part/BBa_T9002/component9> , <http://partsregistry.org/part/BBa_T9002/component2> .
 <http://partsregistry.org/part/BBa_T9002> <http://sbols.org/v3#hasInterface> <http://partsregistry.org/part/BBa_T9002/Interface1> .
