@@ -11,6 +11,14 @@
 			<groupId>org.sbolstandard</groupId>
 			<artifactId>libSBOLj</artifactId>
 			<version>2.4.0</version>
+			<!-- this jar bundles the sbol-data libraries, which are published nowhere as separate artifacts -->
+			<classifier>withDependencies</classifier>
+			<exclusions>
+				<exclusion>
+					<groupId>org.sbolstandard</groupId>
+					<artifactId>*</artifactId>
+				</exclusion>
+			</exclusions>
 		</dependency>
 		<dependency>
 			<groupId>org.apache.commons</groupId>
